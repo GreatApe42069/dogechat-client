@@ -193,7 +193,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 
 ## License
 
-This project is released into the public domain. See the [LICENSE](LICENSE.md) file for details.
+This project is released into the public domain. See the [LICENSE](LICENSE) file for details.
 
 ---
 
